@@ -1,4 +1,3 @@
-# Introductie
 Het is echt super vet om helponlne te zien!
 * In 1 keer
 * In 2 keer
